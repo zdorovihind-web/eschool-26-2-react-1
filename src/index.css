@@ -109,3 +109,33 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+.header {
+  text-align: center;
+  margin: 16px 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.cards-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.card {
+  padding: 16px;
+  border-radius: 8px;
+  width: 200px;
+  box-sizing: border-box;
+}
+
+.name-btn {
+  margin-top: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
